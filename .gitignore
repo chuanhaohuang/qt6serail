@@ -1,0 +1,8 @@
+/build/
+/cmake-build-*/
+/.qt/
+*.user
+*.autosave
+*.exe
+*.app/
+.DS_Store
